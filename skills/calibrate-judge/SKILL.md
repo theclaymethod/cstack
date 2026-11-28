@@ -35,4 +35,4 @@ Recommend a judge only under the declared evidence/policy; otherwise report not 
 
 Offer [calibration capture](../expert-mode/references/calibration-capture.md) for owner adjudications; consent to save is separate from authority to change gold.
 
-At an automated change checkpoint, offer review now, continue to the agreed stop, or continue for N more rounds. Follow the [change review](../hill-climb/references/change-review.md) rules for inherited cadence and uncommitted experiments. Obtain explicit user acceptance of the proposed changes before any Git commit, including local or worker commits.
+Follow [change review](../hill-climb/references/change-review.md) for review cadence, private local checkpoints, and adoption.

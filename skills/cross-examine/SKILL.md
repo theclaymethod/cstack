@@ -37,4 +37,4 @@ Before adopting any repair or lesson, show the user what each change does: which
 
 After corrections or confirmed labels, offer [scoped calibration capture](../expert-mode/references/calibration-capture.md); agent verdicts retain their own authority.
 
-At an automated change checkpoint, offer review now, continue to the agreed stop, or continue for N more rounds. Follow the [change review](../hill-climb/references/change-review.md) rules for inherited cadence and uncommitted experiments. Obtain explicit user acceptance of the proposed changes before any Git commit, including local or worker commits.
+Follow [change review](../hill-climb/references/change-review.md) for review cadence, private local checkpoints, and adoption.

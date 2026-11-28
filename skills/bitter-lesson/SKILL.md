@@ -27,4 +27,4 @@ Before adopting a simplified bundle, tell the user what each removal changes in 
 
 Offer [calibration capture](../expert-mode/references/calibration-capture.md) for corrections or user-confirmed labels surfaced during comparisons.
 
-At an automated change checkpoint, offer review now, continue to the agreed stop, or continue for N more rounds. Follow the [change review](../hill-climb/references/change-review.md) rules for inherited cadence and uncommitted experiments. Obtain explicit user acceptance of the proposed changes before any Git commit, including local or worker commits.
+Follow [change review](../hill-climb/references/change-review.md) for review cadence, private local checkpoints, and adoption.

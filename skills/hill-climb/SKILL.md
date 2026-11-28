@@ -11,7 +11,7 @@ Use the [shared decision ledger](../create-eval/references/decision-ledger.md) t
 
 ## Campaign contract
 
-Recover owner decisions and the native runtime. Freeze [the contract](references/campaign.md): editable target, objective/direction, quality/regression/resource constraints, evaluation boundary, case/family membership, allowed feedback, trial/seed/judge/cache policy, total budget with confirmation reserve, stopping and promotion rule. Hash content/configuration and dependencies; IDs alone are insufficient. Keep unknown versions explicit.
+Recover owner decisions and the native runtime. Freeze [the contract](references/campaign.md): editable target, objective/direction, quality/regression/resource constraints, evaluation boundary, case/family membership, allowed feedback, trial/seed/judge/cache policy, total budget with confirmation reserve, stopping and promotion rule. Record any owner-granted [checkpoint authority](references/change-review.md#private-local-checkpoints). Hash content/configuration and dependencies; IDs alone are insufficient. Keep unknown versions explicit.
 
 Cases, labels, grader semantics and reserved answers remain outside candidate edits. An evaluator change needs a new comparable revision. Use existing infrastructure; [optimizers](references/optimizers.md) describes optional DSPy/Ax/GEPA/Halo integration. For generated data or DSPy, read [the project-local handoff](references/data-handoff.md); implementations stay outside installed skills.
 
@@ -35,4 +35,4 @@ Return exact selected artifact/diff, original/candidate identities, per-case gai
 
 Offer [calibration capture](../expert-mode/references/calibration-capture.md) for corrections or user-reviewed outcomes; candidate improvements alone supply no human labels.
 
-At an automated change checkpoint, offer review now, continue to the agreed stop, or continue for N more rounds. Follow the [change review](references/change-review.md) rules for inherited cadence and uncommitted experiments. Obtain explicit user acceptance of the proposed changes before any Git commit, including local or worker commits.
+Follow [change review](references/change-review.md) for review cadence, private local checkpoints, and adoption.
