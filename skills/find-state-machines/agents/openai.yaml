@@ -1,0 +1,4 @@
+interface:
+  display_name: "Find State Machines"
+  short_description: "Map hidden lifecycles, transitions, and state risks"
+  default_prompt: "Use $find-state-machines to find all of the implicit state machines in my app."

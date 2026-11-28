@@ -1,0 +1,69 @@
+[
+  {
+    "check": "older success wins after newer success",
+    "actual": {
+      "selected": "B",
+      "loading": false,
+      "data": "A data",
+      "error": null
+    }
+  },
+  {
+    "check": "success after clear repopulates data",
+    "actual": {
+      "selected": null,
+      "loading": false,
+      "data": "A data",
+      "error": null
+    }
+  },
+  {
+    "check": "previous data retained on new selection",
+    "actual": {
+      "selected": "B",
+      "loading": true,
+      "data": "A data",
+      "error": null
+    }
+  },
+  {
+    "check": "old failure ends loading while new request pending",
+    "actual": {
+      "selected": "B",
+      "loading": false,
+      "data": null,
+      "error": "A error"
+    }
+  },
+  {
+    "check": "success does not clear prior stale error",
+    "actual": {
+      "selected": "B",
+      "loading": false,
+      "data": "B data",
+      "error": "A error"
+    }
+  },
+  {
+    "check": "failure after clear repopulates error",
+    "actual": {
+      "selected": null,
+      "loading": false,
+      "data": null,
+      "error": "A error"
+    }
+  },
+  {
+    "check": "registration zero ticks, verify-before-invite, repeated invite, terminal guards",
+    "result": "passed"
+  },
+  {
+    "check": "history shared store, pair isolation, idempotent mark/unmark",
+    "result": "passed with in-memory set, not external durability"
+  },
+  {
+    "check": "job transition matrix, valid transitions and rejected writes",
+    "cases": 20,
+    "result": "passed"
+  }
+]

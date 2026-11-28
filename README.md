@@ -45,6 +45,7 @@ With good production traces, use LangChain's [eval-engineering](https://github.c
 | [expert-mode](skills/expert-mode/SKILL.md) | Capture explicit judgments while you work. |
 | [distill-me](skills/distill-me/SKILL.md) | Recover judgments from a session. |
 | [bootstrap](skills/bootstrap/SKILL.md) | Interview for intent and review proposed scenarios. |
+| [find-state-machines](skills/find-state-machines/SKILL.md) | Trace lifecycles encoded across fields, guards, and callbacks. See the [validation report](evals/find-state-machines/REPORT.md). |
 | [create-eval](skills/create-eval/SKILL.md) | Turn reviewed evidence into cases and graders. |
 | [calibrate-judge](skills/calibrate-judge/SKILL.md) | Fit and validate a judge against labeled outcomes. |
 | [run-eval](skills/run-eval/SKILL.md) | Execute evals and report what ran. |
@@ -77,7 +78,7 @@ Untuned describes the target; the other rows describe evidence. Playground check
 
 ```bash
 npx skills add theclaymethod/cstack \
-  --skill expert-mode distill-me bootstrap create-eval run-eval cross-examine hill-climb co-climb adversarial-cases calibrate-judge ablation bitter-lesson help tutor \
+  --skill expert-mode distill-me bootstrap find-state-machines create-eval run-eval cross-examine hill-climb co-climb adversarial-cases calibrate-judge ablation bitter-lesson help tutor \
   -a codex -a claude-code -a cursor --copy
 ```
 

@@ -1,0 +1,71 @@
+{
+  "recorded_at": "2026-11-27T18:09:39.345355+00:00",
+  "source_base": "c12d18a160608059236b14d065fa9680afede7ab",
+  "files": {
+    "evals/find-state-machines/fixture/README.md": "02df1e3153a883cd3f39c4210ce2519faf6a1a659fb64c47eefe3fc19fa0e275",
+    "evals/find-state-machines/fixture/activation.py": "0e8da723d0b44f159a62d75100f62c6c26c1996d8e28f654278253103e689f55",
+    "evals/find-state-machines/fixture/history.py": "4346019a686a013e9719d885c8218c1bdc9c876c423fece31b20a624d94b1787",
+    "evals/find-state-machines/fixture/jobs.py": "745a90798d1b1b2964a77561a344b12e31bd3834c79597f6274c01f99e3e2402",
+    "evals/find-state-machines/fixture/library.py": "111e7c5708890ddbe98eb7340421acc5fe94924dc8c0c9680b5316e20572bebd",
+    "skills/find-state-machines/SKILL.md": "c74f191ac8acd4ec46c9c5804ac54798842363e6480c0252fbe70e13c19e0a1d",
+    "skills/find-state-machines/agents/openai.yaml": "b70e96666b06004971c91e1cceb2c3d8de481ed16410aec1c011315d125df374",
+    "skills/find-state-machines/references/discovery.md": "8a3f102f832e75a702ce8460553e4f01b24667a267d372d154df2c2c1bc9b8c6",
+    "skills/find-state-machines/references/report.md": "1c2fe44113cb63c560ac825392ea9827208f88ebf9b6092463d02f5b950424b7"
+  },
+  "installed_skill": "~/.codex/skills/find-state-machines -> ~/.agents/skills/find-state-machines -> working-tree skills/find-state-machines (all four files verified)",
+  "forward_test": {
+    "protocol": "evals/find-state-machines/README.md#forward-test-protocol",
+    "isolation": "Fresh agent, no conversation inheritance. Prompt-limited input paths on shared filesystem. Reader saved output in separate in-memory scratch directory before post-run transfer.",
+    "report_path": "evals/find-state-machines/REPORT.md",
+    "report_sha256": "638dcdaa2ae3838ee2425c3b58f34605916a0f3e5068f2ee1433fd87dacc2ead",
+    "audit_delimiter": "\n<!-- BEGIN FROZEN BLIND AUDIT -->\n",
+    "audit_location": "All bytes after the delimiter through EOF in report_path.",
+    "audit_sha256": "3cc67d250072473c78613adfd6f329492e3494c04f03fbb21cb56266b445109c",
+    "audit_bytes": 9098,
+    "semantic_criteria_passed": 7,
+    "semantic_criteria_total": 7
+  },
+  "operator_replay": {
+    "fixture_controls_passed": 5,
+    "runtime_result_records": 9,
+    "media_observations": 6,
+    "registration_groups": 1,
+    "history_groups": 1,
+    "job_matrix": {
+      "accepted": 4,
+      "rejected": 16
+    },
+    "script_and_result_hashes": {
+      "evals/find-state-machines/check_fixture.py": "d52a702345b3682fdba70000b23da6b3080dd2c5ce465dfcc513b3468275fe6d",
+      "evals/find-state-machines/evidence/checks.py": "6de5b1b411b3f102570cd7eadf52250f0c1db877a14102ba821c04996ed1e787",
+      "evals/find-state-machines/evidence/results.json": "5fc1ff449eeedc121658c1d5e0054b6e02acde85a325390e05f21f8b18e33213"
+    }
+  },
+  "previous_run": {
+    "recorded_at": "2026-11-07T21:29:58.437852+00:00",
+    "source_base": "227c7746ded27a9fb3b4167d1927c78982ac5c9b",
+    "files": {
+      "skills/find-state-machines/SKILL.md": "e4eb44773348087082210497ed0130d25f2d28423bd240d1a10e0fd0ef2d80e8",
+      "skills/find-state-machines/references/report.md": "1c2fe44113cb63c560ac825392ea9827208f88ebf9b6092463d02f5b950424b7",
+      "skills/find-state-machines/references/discovery.md": "8a3f102f832e75a702ce8460553e4f01b24667a267d372d154df2c2c1bc9b8c6",
+      "skills/find-state-machines/agents/openai.yaml": "b70e96666b06004971c91e1cceb2c3d8de481ed16410aec1c011315d125df374",
+      "evals/find-state-machines/fixture/library.py": "111e7c5708890ddbe98eb7340421acc5fe94924dc8c0c9680b5316e20572bebd",
+      "evals/find-state-machines/fixture/jobs.py": "745a90798d1b1b2964a77561a344b12e31bd3834c79597f6274c01f99e3e2402",
+      "evals/find-state-machines/fixture/activation.py": "0e8da723d0b44f159a62d75100f62c6c26c1996d8e28f654278253103e689f55",
+      "evals/find-state-machines/fixture/history.py": "4346019a686a013e9719d885c8218c1bdc9c876c423fece31b20a624d94b1787"
+    },
+    "forward_test": {
+      "original_artifact_hashes": {
+        "checks.py": "d8dff350254ceb4a6a00bafe035114a4a14ecda934a2aa3bde062af66a3a62fe",
+        "results.json": "5fc1ff449eeedc121658c1d5e0054b6e02acde85a325390e05f21f8b18e33213",
+        "audit.md": "deae84ea6efe70361f94c4122e0c0b28e1327b129eb5951c52dd04fc7947ae6d"
+      },
+      "portable_artifact_hashes": {
+        "checks.py": "6de5b1b411b3f102570cd7eadf52250f0c1db877a14102ba821c04996ed1e787",
+        "results.json": "5fc1ff449eeedc121658c1d5e0054b6e02acde85a325390e05f21f8b18e33213",
+        "audit.md": "7fbc65b8129f73e0e05187c14a014a3c40cb5ebbc8518f2343c8b2fa17b37b1b"
+      },
+      "path_normalization": "Machine-local fixture and scratch paths replaced with repository-relative paths. The portable check resolves fixture from its file location. No semantic findings or checks edited."
+    }
+  }
+}
