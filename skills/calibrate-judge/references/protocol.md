@@ -10,11 +10,19 @@ Flag contradictory, unsupported and incomplete labels for owner review. Do not r
 
 Group dependent records before assigning partitions: source tasks/documents, duplicates, transformations, shared templates and connected ancestry. Use grouped development folds when needed, and reserve independent final evidence when sufficient data exists. A split name does not enforce blindness. Small or fully exposed data can establish development results while leaving final calibration unsupported.
 
+## Roles and isolation
+
+- The proposer tunes instructions, examples or typed questions and options using only exposed development disagreements.
+- A fresh read-only judge or isolated backend receives only allowlisted evidence. Withhold gold, rationales, split names and tuning history. Prefer a distinct model family when authorized. Reserve the full cost before running candidates and repeats in parallel.
+- A comparator script freezes complete predictions and hashes before reading gold, computes agreement, errors and probability metrics, and enforces the final exposure policy.
+
+Without isolated contexts, run sequentially with the same code for projection and freezing. Disclose prior gold exposure and make no claim of blindness. See the [harness mapping](../../run-eval/references/harnesses.md).
+
+Protect comparator assets with actual access controls when the claim depends on enforced separation. An allowlist and an ordinary host process establish an inspected input boundary, not containment against a malicious process.
+
 ## Freeze the measurement
 
 Record original criterion meaning, input projection/allowed references, label and family identities, partition/exposure history, backend/model version, prompt/questions/examples, parser, thresholds/calibrator, repeats/cache/retry policy and budget. Keep unknown version facts explicit.
-
-Separate three execution roles wherever the harness supports it (see [harness mapping](../../run-eval/references/harnesses.md)): the **proposer/tuner** inspects only exposed development disagreements; the **blinded judge executor** runs in a fresh isolated subagent or separate backend process receiving only declared runtime evidence (never gold, rationales, or split metadata); and a **deterministic comparator script** freezes predictions and hashes before reading gold. Protect comparator assets with actual access controls when the claim depends on enforced separation. An allowlist and an ordinary host process establish an inspected input boundary, not containment against a malicious process.
 
 Preserve predictions and raw responses before comparison reads gold. Require exact case/check membership, unchanged source/configuration and consistent raw-to-parsed decisions. A candidate manifest or matched empty inventory is not proof that required judging occurred. Keep errors and partial reservations visible on interruption; use fresh identities for new work and preserve previous attempts.
 

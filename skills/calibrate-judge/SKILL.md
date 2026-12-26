@@ -9,19 +9,13 @@ Lead user-facing replies with the result or decision needed. For several points,
 
 Follow the [shared decision ledger](../create-eval/references/decision-ledger.md) from the disputed rows to their evidence, then append the calibration decision and receipt. Start with the decision this judge will make. Describe a costly false pass and a costly false rejection in the owner's terms. Keep label agreement, threshold selection, probability calibration and repeated-input stability distinct. Implement adapters/data/experiments in the project, reusing its runner and format.
 
-## Execution architecture
-
-Separate three roles so tuning never contaminates blind judging (see [harness mapping](../run-eval/references/harnesses.md)):
-
-- **Proposer / tuner:** Sees only exposed development disagreements to refine LLM instructions/examples or typed questions/options.
-- **Blinded judge executor (fresh subagent or isolated backend):** Receives only allowlisted runtime payloads—never gold labels, rationales, split names, or tuning history. Fan out parallel candidate/repeat batches under a pre-reserved budget. Where authorized, prefer a distinct model family/provider from the evaluated generator to reduce self-preference bias.
-- **Deterministic comparator (code):** Freezes complete predictions and hashes before reading gold, computes agreement/error/probability metrics, and enforces final-exposure guards. Without isolated contexts, disclose any prior gold exposure instead of claiming blindness.
+Separate tuning from blind judging and use code to freeze and hash predictions before comparing labels. Follow [roles and isolation](references/protocol.md#roles-and-isolation).
 
 ## Gold and backend contract
 
 Recover original inputs, reviewed outputs/versions, criterion scope, permitted references, source families and label authority. Read [the protocol](references/protocol.md). Disputed/incomplete labels remain a visible queue. Freeze intended criteria; semantic rubric/gold/aggregation changes need owner adjudication and a new comparable revision.
 
-Establish costly errors, labels, abstention/fallback, mutable judge components, supported model/backend, budget and acceptance policy. Missing release targets do not imply approval. Weight training, paid calls, uploads and reserved-label access require actual capability and scope; missing gold/setup leaves those claims unrun.
+Establish costly errors, labels, abstention/fallback, mutable judge components, supported model/backend, budget and acceptance policy. Reserve the full cost of each batch in code before dispatch. Missing release targets do not imply approval. Weight training, paid calls, uploads and reserved-label access require actual capability and scope; missing gold/setup leaves those claims unrun.
 
 Map [backend capabilities](references/backends.md). Preserve raw responses, optional fields, normalization errors, versions and costs. Typed Jev-style decisions need no invented explanations; generative reasons are optional. Concentration confidence is not event probability.
 

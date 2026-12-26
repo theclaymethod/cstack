@@ -7,11 +7,7 @@ description: Use a Socratic interview to discover the boundaries of a product sp
 
 Lead user-facing replies with the result or decision needed. For several points, put each in its own short, plain-language bullet. A single answer can be one sentence. Link detailed evidence. Preserve open questions, approval gates and any requested artifact format.
 
-## Execution architecture
-
-- **Inline Socratic interview:** Keep owner interviews, contrast questions, topic readback confirmations, and `SCENARIOS.md` approvals interactive in the main session.
-- **Optional parallel scenario expansion:** When expanding confirmed boundaries into broader scenario proposals under [scenario generation](references/scenarios.md), fan out independent scenario authors by coverage slice (read-only on repo, scratch-only writes) returning proposed expectations only—never gold labels or evaluator code—for the coordinator to merge before owner review.
-- **Handoff & fallback:** Hand approved scenarios to [Create Eval](../create-eval/SKILL.md) for authoring and isolated validation. Without subagents, generate expansion slices inline and disclose local-only coverage; see [harness mapping](../run-eval/references/harnesses.md).
+Keep the interview, readbacks and scenario approvals in the main session. For optional scenario expansion, follow [roles and isolation](references/scenarios.md#roles-and-isolation).
 
 ## Intent interview
 

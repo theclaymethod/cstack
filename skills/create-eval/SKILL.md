@@ -9,11 +9,7 @@ Lead user-facing replies with the result or decision needed. For several points,
 
 Start with one decision the eval will inform and one case where a wrong answer would change that decision. Establish source authority, judged unit, observable success and legitimate alternatives. Separate assertion correctness, preferences, process and missing evidence; one bad assertion does not label its neighbors. Keep ambiguous cases provisional while other work continues.
 
-## Execution architecture
-
-- **Inline authoring & review:** Keep evidence triage, [local trace review](references/trace-review.md), verifier modality matching, and unresolved clarifications with the user.
-- **Parallel trace collection (optional):** When traces are absent, collect early-development runs across independent scenario slices in isolated scratch or worktree states under [early development](references/early-development.md).
-- **Fresh control validator:** Before leaving draft status, dispatch a fresh, non-forked subagent to execute legitimate, failing, boundary, alternative, and wrong-product controls plus offline code-check replays through the real grading path, and inspect allowlisted judge payloads for label leakage. Without subagents, run deterministic control scripts inline and disclose self-checking; see [harness mapping](../run-eval/references/harnesses.md).
+Review evidence, verifier choice and open questions with the user. Follow [roles and isolation](references/roles-and-isolation.md) for trace collection and fresh control validation.
 
 ## Evidence and cases
 
@@ -33,7 +29,7 @@ Keep labels/rationales and label-bearing metadata outside allowlisted judge inpu
 
 ## Completion contract
 
-The package remains a draft until legitimate, failing, boundary and alternative controls execute through its real grading path. Preserve earlier evidence when checks change. Use [judge guidance](references/judges.md) and [Calibrate Judge](../calibrate-judge/SKILL.md) for semantic fitting to authoritative labels; freeze criteria, parser, model/config, runner, sampling and budget before comparison.
+Keep the package in draft until the validator checks judge payloads for label leaks and runs legitimate, failing, boundary, alternative and wrong-product controls plus applicable offline replays through the real grading path. Preserve earlier evidence when checks change. Use [judge guidance](references/judges.md) and [Calibrate Judge](../calibrate-judge/SKILL.md) for semantic fitting to authoritative labels; freeze criteria, parser, model/config, runner, sampling and budget before comparison.
 
 Before owner review, use [Cross-Examine](../cross-examine/SKILL.md) with original intent, access and a bounded budget. Run two plausible wrong products through the real verifier: one returns the right artifact with wrong content, and one always emits the artifact. Include at least one negative-space guard where the behavior must not occur, and verify that the always-emit product fails it. Record what ran and what the verifier missed; a hypothetical control is not evidence.
 

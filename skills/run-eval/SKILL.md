@@ -9,11 +9,7 @@ Lead user-facing replies with the result or decision needed. For several points,
 
 Read the [shared decision ledger](../create-eval/references/decision-ledger.md) for the case revisions in scope and append the run receipt there. Run the frozen eval through the project's entrypoint. Inspect an actual result alongside its input before summarizing the run. [Hill Climb](../hill-climb/SKILL.md) owns product optimization; [Calibrate Judge](../calibrate-judge/SKILL.md) owns judge fitting. Keep both separate from this run.
 
-## Execution architecture
-
-- **Code owns mechanics:** Deterministic scripts handle schema validation, allowlisted blind payload projection, code checks, content/verdict hashing, and post-freeze gold comparison.
-- **Fresh isolated judge subagent(s):** Run semantic binary criteria in a fresh, non-forked, read-only subagent receiving only the allowlisted blind payload—never generator reasoning, edit history, or gold labels. Fan out parallel case/criterion batches or run long suites in the background when supported; use an authorized distinct model family/provider when configured for judge diversity.
-- **Fallback:** If subagents are unavailable, fall back to the active agent only with explicit disclosure of any prior exposure to generator context or gold labels; see [harness mapping](references/harnesses.md).
+Use code to project inputs and freeze verdict hashes before reading labels. Route semantic checks to a fresh read-only judge, following [roles and isolation](references/package.md#roles-and-isolation).
 
 ## Freeze the run and inputs
 

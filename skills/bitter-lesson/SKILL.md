@@ -9,11 +9,7 @@ Lead user-facing replies with the result or decision needed. For several points,
 
 Name one workaround the old model needed and the failure it prevented. That failure becomes a comparison case on the new model. Use [Ablation](../ablation/SKILL.md) for removal and original-baseline quality gates, and [Hill Climb](../hill-climb/SKILL.md) for bounded experiments. Keep adapters and artifacts project-local.
 
-## Execution architecture
-
-- **Parallel worktree cells:** Run each authorized Model × Design cell (A: old/existing, B: old/simplified, C: new/existing, D: new/simplified) in its own isolated Git worktree or run directory with pinned model/version, assembled prompt, tools, and settings, returning uncommitted candidates until explicit user approval.
-- **Blind fixed judge:** Keep the approved evaluator fixed across all cells; when semantic judging is used, run a fresh isolated judge (ideally an authorized distinct provider/family) blind to which model or design produced each output.
-- **Harness-aware candidates & fallback:** Treat replacing fragile prose reminders with deterministic hooks, tool bounds, or code verifiers as a separately scoped simplification candidate. Without parallel worktrees or subagents, run available cells sequentially, leaving missing old-model cells explicitly unrun and disclosing any shared judging context; see [harness mapping](../run-eval/references/harnesses.md).
+Keep the evaluator fixed across isolated cells and any semantic judge blind to the model and design. Follow [roles and isolation](references/migration.md#roles-and-isolation).
 
 ## Contract and comparisons
 

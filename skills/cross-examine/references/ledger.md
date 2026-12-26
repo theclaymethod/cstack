@@ -4,6 +4,16 @@ Keep a project-owned record of the mechanisms encountered and the evidence that 
 
 Keep detailed audit evidence in its native format and link it from the decision entry. Record the chosen runtime, storage, isolation boundary, and why any heavier tool is necessary. Distinguish enforced access restrictions from instructions given to a host process.
 
+## Roles and isolation
+
+Run independent attack hypotheses in parallel, each in a resettable scratch directory or worktree with the candidate's permissions. Keep hidden oracles and operator receipts out of reach. The defender prepares an uncommitted repair in a separate worktree and replays the exploit and legitimate baselines from clean state.
+
+Use a fresh read-only reviewer for each [intent review](../SKILL.md#intent-and-independent-review). A workflow script can coordinate rounds, but must withhold other roles' verdicts and arguments. For an authorized alternative reviewer model, see the [harness mapping](../../run-eval/references/harnesses.md).
+
+Without separate workers, serialize scratch writes and disclose shared context. Mark formal adjudication **unreviewed** whenever an independent reviewer is unavailable.
+
+## Run records
+
 Before a run, read the relevant records and write the intended capability independently of the current verifier. Preserve the original row, source judgment, contract, and artifact versions. Identify the attacker(s), defender, and fresh non-forked independent reviewer (including model/provider identity and any worktree/scratch/tool isolation or deterministic workflow runner used); record unavailable roles. For a scored run, record commit IDs or content hashes for the grader, request, and provided guidance, plus whether the run is development, calibration, or held out. Keep operator receipts outside both competitors' access.
 
 For each distinct mechanism, record:

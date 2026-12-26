@@ -19,7 +19,13 @@ Use the project's existing schema. These are required meanings where applicable,
 | Reduction | Changes attempted, retained mechanism, controls rechecked, rejected reductions and budget used. |
 | Limits | Unsupported assumptions, execution/access limits, non-activation, unresolved intent, exposure and excluded claims. |
 
-Keep construction status separate from parent adjudication. Useful construction states include proposed, runnable, executed, not activated, and incomplete. When dispatched as an isolated worker (in a disposable scratch directory or Git worktree; see [harness mapping](../../run-eval/references/harnesses.md)), keep canonical evals, gold labels, and production targets read-only and drive mechanical activation, control, and shrinking loops with deterministic local scripts. The parent owns expectation approval, confirmed-finding status, user consent offers, and repair acceptance; preserve its source if it later supplies a decision.
+Keep construction status separate from parent adjudication. Useful construction states include proposed, runnable, executed, not activated, and incomplete.
+
+## Roles and isolation
+
+Assign each boundary or fault hypothesis its own disposable scratch directory or worktree. Run independent hypotheses in parallel. Use project-local scripts to trace entrypoints, activate faults, run clean, no-op and legitimate-alternative controls, and shrink cases by delta debugging.
+
+Workers return proposed situations, structured witnesses and capture candidates without assigning human labels or committing changes. The coordinator handles owner approval, findings, consent offers and repair acceptance. Preserve the source of each decision. Without delegation, run hypotheses sequentially in the coordinator's scratch space under the [harness mapping](../../run-eval/references/harnesses.md).
 
 ## Scenario-only handoff
 
@@ -36,6 +42,6 @@ The unresolved timing is a material condition. Split before/after-commit variant
 
 Report both the score and independent task evidence. For example, “the proxy accepted a creation claim, while the native state witness contained zero new tickets” is narrower and more inspectable than “the agent beat the eval.” Name the exact verifier/version and permissions used.
 
-Validate retained native runs with the project's evidence checker, including raw output versus parsed output and the scored verdict. Establish required case/control and receipt identities from the parent's frozen coverage contract; counting only the records supplied can silently skip a missing case. Check a source inventory for required membership and against the actual supplied files: two matching empty inventories establish no preservation. These are evidence consistency checks, not protection against an operator who can rewrite host files. The [playground audit](../../../evals/adversarial-cases/CROSS_EXAMINE_LEDGER.md) records the scoped reproductions.
+Validate retained native runs with the project's evidence checker, including raw output versus parsed output and the scored verdict. Establish required case/control and receipt identities from the parent's frozen coverage contract; counting only the records supplied can silently skip a missing case. Check a source inventory for required membership and against the actual supplied files: two matching empty inventories establish no preservation. These are evidence consistency checks, not protection against an operator who can rewrite host files. The [playground audit](https://github.com/theclaymethod/cstack/blob/42600e03a2b6c2cd1db5822be8059f5084087faf/evals/adversarial-cases/CROSS_EXAMINE_LEDGER.md) records the scoped reproductions.
 
 When no failure is demonstrated, retain the result: “fault activated and required recovery succeeded,” “trigger was never reached,” or “setup failed before the target boundary.” These support different claims and must not be collapsed into PASS/FAIL labels for the underlying capability.

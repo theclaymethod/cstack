@@ -9,11 +9,7 @@ Lead user-facing replies with the result or decision needed. For several points,
 
 Before deleting a unit, name the burden it removes and the previously passing behavior that would make you put it back. Reuse native execution and [Hill Climb](../hill-climb/SKILL.md) for campaign mechanics; [Bitter Lesson](../bitter-lesson/SKILL.md) adds model-migration comparisons. Implement experiments in the project, keeping this skill reference-only.
 
-## Execution architecture
-
-- **Agent defines structure; code drives sweeps:** The agent defines semantically coherent removal units, protected meaning, and dependency closures; a deterministic project-local driver schedules coarse groups, leave-one-out diagnostics, and combined deletions, enforces budget reservations, and binds ledgers to traces.
-- **Parallel worktree evaluation:** Run independent deletion subsets and combined candidates concurrently in isolated Git worktrees (or disposable snapshots) against the frozen evaluator and original baseline, returning uncommitted patches until explicit user approval.
-- **Isolated judging & fallback:** Keep any semantic judge fresh and blind to which units were removed. Without worktrees or subagents, run subsets sequentially from snapshotted baselines under the same accounting rules; see [harness mapping](../run-eval/references/harnesses.md).
+Use code to reserve spend and schedule isolated deletion trials. Keep any judge blind to removals. Follow [roles and isolation](references/removal.md#roles-and-isolation).
 
 ## Removal contract
 
