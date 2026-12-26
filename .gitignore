@@ -22,3 +22,7 @@ fixtures/playground/.claude/
 fixtures/playground/.cursor/
 fixtures/playground/cstack-skills.lock.json
 fixtures/playground/.cstack-source.json
+
+# Ignore local worktrees and recall caches
+.worktrees/
+.wt-*/
