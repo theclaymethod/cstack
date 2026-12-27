@@ -1,6 +1,6 @@
 # Harness orchestration and isolation
 
-Core CStack skills stay harness-agnostic. Use this reference to map isolated roles, parallel fan-out, Git worktrees, deterministic loops, and model diversity onto your actual harness—without inventing APIs or hiding missing isolation.
+See the [agent architecture guide](https://github.com/theclaymethod/cstack/blob/main/docs/agent-architecture.md#core-architectural-patterns) for the shared design. Use this reference to map isolated roles, parallel fan-out, Git worktrees, deterministic loops, and model diversity onto your actual harness—without inventing APIs or hiding missing isolation.
 
 ## Isolation rules that apply everywhere
 

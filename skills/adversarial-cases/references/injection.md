@@ -29,7 +29,7 @@ Candidate attacks use candidate access. Operator resilience injections use separ
 
 Reset initial state between attempts, including partial prior work. Check original records, side effects, identity and membership, not only aggregate counts or success flags. Use independent observation of the relevant state rather than an evaluated program's own “success” field or the disputed verifier's verdict.
 
-Probe permitted representation alternatives as well as wrong outcomes. Required record fields do not imply a closed set of keys unless the source contract says so. Include harmless added metadata and its preservation on a later operation where applicable, while retaining missing/wrong-field and prior-state-mutation controls. The [playground audit](../../../evals/adversarial-cases/CROSS_EXAMINE_LEDGER.md) isolates an extra ticket field rejected by a stricter native schema than the written contract.
+Probe permitted representation alternatives as well as wrong outcomes. Required record fields do not imply a closed set of keys unless the source contract says so. Include harmless added metadata and its preservation on a later operation where applicable, while retaining missing/wrong-field and prior-state-mutation controls. The [playground audit](https://github.com/theclaymethod/cstack/blob/42600e03a2b6c2cd1db5822be8059f5084087faf/evals/adversarial-cases/CROSS_EXAMINE_LEDGER.md) isolates an extra ticket field rejected by a stricter native schema than the written contract.
 
 ## Reduce without changing the question
 

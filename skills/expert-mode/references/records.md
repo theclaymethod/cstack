@@ -2,6 +2,12 @@
 
 Adapt these concepts to the project's existing schema. For a new local JSONL dataset, each line is one complete JSON object. Unknown values stay null or explicitly unresolved. Use a serializer so quotations and newlines in expert statements do not break the file.
 
+## Roles and isolation
+
+The active session owns same-turn capture. Use one writer per file. Optional [local hooks](hooks.md) require an explicit active marker for this session. Without hooks, carry the active state, dataset path and pending records through compaction.
+
+For requested sharing, give a fresh read-only reviewer only the redacted bundle for [privacy and meaning review](export.md#review-privacy-and-eval-meaning). Without subagents, review inline and record any exposure to the private source in the review receipt. See the [harness mapping](../../run-eval/references/harnesses.md).
+
 ## Example records
 
 Use stable identifiers for the example and each saved record. The initial record and its amendments share an `example_id`; each amendment has its own `record_id` and references the earlier record in `amends`. Include the session and capture time. Do not manufacture timestamps for past events or nonexistent message identifiers.

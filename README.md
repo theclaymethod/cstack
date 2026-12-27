@@ -81,7 +81,7 @@ Untuned describes the target; the other rows describe evidence. Playground check
 
 ```bash
 npx skills add theclaymethod/cstack \
-  --skill expert-mode distill-me bootstrap create-eval run-eval cross-examine hill-climb co-climb adversarial-cases calibrate-judge ablation bitter-lesson help tutor \
+  --skill expert-mode distill-me bootstrap create-eval run-eval cross-examine hill-climb co-climb adversarial-cases calibrate-judge ablation bitter-lesson help tutor author-short-tutor \
   -a codex -a claude-code -a cursor --copy
 ```
 

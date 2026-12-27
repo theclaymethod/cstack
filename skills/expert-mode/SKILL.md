@@ -9,11 +9,7 @@ Lead user-facing replies with the result or decision needed. For several points,
 
 When the expert corrects an output, capture the specific behavior they judged and the reason they gave. Leave unstated reasons open. Activate only on explicit request; installing skills, discussing capture, or configuring hooks does not activate capture. Stay active through compaction until stopped. A new session needs a new invocation. [Distill Me](../distill-me/SKILL.md) is retrospective and leaves this mode unchanged.
 
-## Execution architecture
-
-- **Inline live capture:** Keep observation and same-turn persistence in the active session under one writer (or separate concurrent files) so capture does not interrupt authorized work.
-- **Opt-in session-gated hooks:** To avoid relying on model memory across turns or compaction, projects may configure optional local lifecycle hooks under [hook guidance](references/hooks.md). Hooks must stay dormant unless the current session has an explicit active marker.
-- **Isolated export review:** For requested sharing, run a fresh read-only reviewer subagent on the redacted bundle only (never private source) to check PII and eval meaning under [export review](references/export.md). Without subagents, review inline and disclose source exposure; see [harness mapping](../run-eval/references/harnesses.md).
+Keep live capture in the active session. Follow [roles and isolation](references/records.md#roles-and-isolation) for session-gated hooks and requested export reviews.
 
 ## Capture contract
 

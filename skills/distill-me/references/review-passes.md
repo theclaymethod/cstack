@@ -1,6 +1,12 @@
 # Retrospective review passes
 
-These prompts adapt Reflect's locate, independent review, synthesis, and routing pattern to eval data rather than skill edits. Dispatch the three lenses in parallel as **fresh read-only subagents** (see [harness mapping](../../run-eval/references/harnesses.md)), passing the bounded current-session transcript path or excerpt, the existing dataset/rubric references, and any known coverage gaps explicitly. Do not run them in a history-less fork without supplying that bounded source. Without subagents, run the three lenses sequentially in the main session and disclose sequential extraction. Do not substitute an unsupported interpretation for the source. Use only as much source material as needed within the established access boundary.
+These prompts adapt Reflect's locate, independent review, synthesis, and routing pattern to eval data rather than skill edits. Use only as much source material as needed within the established access boundary.
+
+## Roles and isolation
+
+For substantial sessions, run the Corrections, Rubric and Evidence-quality passes in parallel with fresh read-only subagents. Give each reviewer the bounded current-session excerpt or transcript path, existing dataset and rubric references, and known gaps. Return candidates to the coordinator for [synthesis](#synthesis-prompt) and a single merge.
+
+Without subagents, run all three passes sequentially in the main session and disclose sequential extraction. See the [harness mapping](../../run-eval/references/harnesses.md).
 
 ## Common reviewer instructions
 

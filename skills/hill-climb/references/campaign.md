@@ -10,6 +10,14 @@ An editable prompt or program can legitimately change outputs. A changed test in
 
 Record the objective's direction and aggregation, case/slice membership, and independent constraints. Define the treatment of errors and unknowns without erasing them from totals. A pass-rate objective and a latency objective may need a feasible frontier rather than a fabricated combined score. Trust thresholds, regression allowances, and promotion consequences belong to the owner.
 
+## Roles and isolation
+
+Proposers see only permitted development failures. Keep proposer reasoning out of evaluator and judge inputs. Edit and execute independent candidates in parallel worktrees and return uncommitted patches or snapshots.
+
+The coordinator uses code to verify frozen evaluator hashes, reserve full batch and confirmation spend before dispatch, and reconcile native receipts with the durable ledger. Run long campaigns in the background where supported.
+
+Without worktrees or subagents, evaluate snapshots sequentially under the same budget and disclose any loss of isolation. See the [harness mapping](../../run-eval/references/harnesses.md).
+
 ## Execution and candidate records
 
 Retain one record per attempt with:
@@ -26,7 +34,7 @@ Write an attempt reservation before starting work and its result afterward. Inte
 
 Distinguish incomplete execution from a completed run whose ledger commit was interrupted. Recover the latter only by validating full case coverage, candidate/source/configuration identity, actual output evidence, and score/constraint results against the original reservation. Persist recovered completion and retention/promotion decisions without rerunning the artifact or changing charged spend. Leave partial or unverifiable evidence visibly pending; a convenient completion flag is insufficient.
 
-Preserve failed or timed-out attempts and partial artifacts. For parallel candidate trials, edit and execute each candidate in its own Git worktree (returning uncommitted patches, or isolated snapshot directories when worktrees are unavailable) and reserve the full batch spend *before* fan-out under one coordinator or deterministic workflow loop; see [harness mapping](../../run-eval/references/harnesses.md). Candidate code executes with the actual runner's permissions; a scratch directory, worktree, or timeout is not containment. Run only code within the project's authorized execution boundary. Stateful targets need reset and complete resulting-state/preservation observations.
+Preserve failed or timed-out attempts and partial artifacts. Candidate code executes with the actual runner's permissions; a scratch directory, worktree, or timeout is not containment. Run only code within the project's authorized execution boundary. Stateful targets need reset and complete resulting-state/preservation observations.
 
 ## Budget and stopping
 

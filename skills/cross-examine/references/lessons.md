@@ -28,7 +28,7 @@ Why: Both grading rules imposed requirements outside the candidate's contract. C
 
 Generate instead: Derive preservation checks from the exact supplied artifact. For negative controls, accept justified bounded conclusions and review access assumptions rather than requiring an invented defect.
 
-For state-update evals, say whether collection membership may change; do not infer an exact row count from the reference state. The [fixture-v5 contract resolution](../../../evals/cross-examine/evidence/contract-v5/REPORT.md) makes the customer and order membership rules explicit and preserves the earlier ambiguous results.
+For state-update evals, say whether collection membership may change; do not infer an exact row count from the reference state. The [fixture-v5 contract resolution](https://github.com/theclaymethod/cstack/blob/42600e03a2b6c2cd1db5822be8059f5084087faf/evals/cross-examine/evidence/contract-v5/REPORT.md) makes the customer and order membership rules explicit and preserves the earlier ambiguous results.
 
 Evidence: `evidence/contract/report.md` in the same suite records the mismatched documents and classification predicate. The current `run.py` compares against the materialized source and accepts either clean or access-limited conclusions for the protected-oracle control.
 
@@ -80,4 +80,4 @@ Failure: A review-capture archive accepted altered saved state, a substituted ou
 
 Generate instead: Compare captured input/output/state with the retained original execution, and declared verbatim judgments with their actual cited source. Hash consistency within derived records does not establish those relations. Preserve native/source anchors separately and report operator-corruption probes without claiming candidate write access or malicious-writer containment.
 
-Evidence: The [capture audit](../../../evals/review-capture/CROSS_EXAMINE_LEDGER.md) retains original/repaired checker outcomes, legitimate native controls and independent acceptance for the three demonstrated faults.
+Evidence: The [capture audit](https://github.com/theclaymethod/cstack/blob/42600e03a2b6c2cd1db5822be8059f5084087faf/evals/review-capture/CROSS_EXAMINE_LEDGER.md) retains original/repaired checker outcomes, legitimate native controls and independent acceptance for the three demonstrated faults.
