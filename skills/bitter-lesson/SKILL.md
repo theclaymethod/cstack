@@ -1,6 +1,6 @@
 ---
 name: bitter-lesson
-description: Revisit production prompts and context when upgrading models, testing which legacy steering and scaffolding can be removed. Use for model-migration simplification and retiring workarounds whose value may have changed with model capability.
+description: Revisit production prompts, context, and scaffolding when upgrading models, testing which legacy steering and workarounds can be removed across model-by-design comparisons. Use for model-migration simplification—not for same-model deletion alone (ablation).
 ---
 
 # Bitter Lesson
@@ -8,6 +8,8 @@ description: Revisit production prompts and context when upgrading models, testi
 Lead user-facing replies with the result or decision needed. For several points, put each in its own short, plain-language bullet. A single answer can be one sentence. Link detailed evidence. Preserve open questions, approval gates and any requested artifact format.
 
 Name one workaround the old model needed and the failure it prevented. That failure becomes a comparison case on the new model. Use [Ablation](../ablation/SKILL.md) for removal and original-baseline quality gates, and [Hill Climb](../hill-climb/SKILL.md) for bounded experiments. Keep adapters and artifacts project-local.
+
+Keep the evaluator fixed across isolated cells and any semantic judge blind to the model and design. Follow [roles and isolation](references/migration.md#roles-and-isolation).
 
 ## Contract and comparisons
 

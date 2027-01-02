@@ -30,6 +30,12 @@ Use constrained pairwise coverage only when interactions across several dimensio
 
 After rejecting infeasible or repetitive cases, recompute any claimed interaction coverage. Report uncovered combinations and budget limits rather than counting removed rows as covered.
 
+## Roles and isolation
+
+Only expand confirmed boundaries. Assign independent coverage slices to parallel scenario authors with read-only access to the repo and separate scratch paths. Without subagents, generate the slices in the main session and disclose local-only coverage. See the [harness mapping](../../run-eval/references/harnesses.md).
+
+The coordinator merges proposals for owner review. Leave gold labels and evaluator code out of the proposals. Hand approved scenarios to [Create Eval](../../create-eval/SKILL.md) for authoring and isolated validation.
+
 ## Worker brief
 
 Give each scenario author a bounded assignment with:
@@ -40,7 +46,7 @@ Give each scenario author a bounded assignment with:
 - A scratch destination owned only by that author.
 - Required output: situation/input and context, initial state where relevant, proposed expectation and concise reason, requirement link, assumptions, origin/source, method, and source/construction family.
 
-Ask authors to return proposals and gaps, not gold labels. After the first independent pass, the coordinator can commission targeted additions for missed boundaries. Record that these later proposals were informed by earlier ones.
+Ask authors to flag coverage gaps. After the first independent pass, the coordinator can commission targeted additions for missed boundaries. Record that these later proposals were informed by earlier ones.
 
 ## Merge by meaning and verify feasibility
 

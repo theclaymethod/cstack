@@ -1,11 +1,13 @@
 ---
 name: bootstrap
-description: Use a Socratic interview to discover the boundaries of a product spec and index the scenarios its evals should cover.
+description: Use a Socratic interview to discover the boundaries of a product spec, confirm topic readbacks, and index the reviewed scenarios its evals should cover. Use for /bootstrap, $bootstrap, or starting evals from intent before useful traces exist.
 ---
 
 # Bootstrap
 
 Lead user-facing replies with the result or decision needed. For several points, put each in its own short, plain-language bullet. A single answer can be one sentence. Link detailed evidence. Preserve open questions, approval gates and any requested artifact format.
+
+Keep the interview, readbacks and scenario approvals in the main session. For optional scenario expansion, follow [roles and isolation](references/scenarios.md#roles-and-isolation).
 
 ## Intent interview
 

@@ -2,6 +2,12 @@
 
 Adapt these concepts to the project's existing schema. For a new local JSONL dataset, each line is one complete JSON object. Unknown values stay null or explicitly unresolved. Use a serializer so quotations and newlines in expert statements do not break the file.
 
+## Roles and isolation
+
+The active session owns same-turn capture. Use one writer per file. Optional [local hooks](hooks.md) require an explicit active marker for this session. Without hooks, carry the active state, dataset path and pending records through compaction.
+
+For requested sharing, give a fresh read-only reviewer only the redacted bundle for [privacy and meaning review](export.md#review-privacy-and-eval-meaning). Without subagents, review inline and record any exposure to the private source in the review receipt. See the [harness mapping](../../run-eval/references/harnesses.md).
+
 ## Example records
 
 Use stable identifiers for the example and each saved record. The initial record and its amendments share an `example_id`; each amendment has its own `record_id` and references the earlier record in `amends`. Include the session and capture time. Do not manufacture timestamps for past events or nonexistent message identifiers.
@@ -51,7 +57,7 @@ Record capture provenance when useful, including live versus retrospective captu
 
 Use ordinary Markdown/JSONL and project-relative references where practical. The skill should work through Claude, Codex, Cursor, or another agent's normal file tools without depending on a particular transcript database, API, plugin, or subagent feature. Do not assume access to another application's conversation history.
 
-Carry the active mode, established paths, session/example/criterion IDs, pending questions, and unsaved entries in the current session's handoff or compaction summary. Read only history already provided or explicitly authorized for this workflow. A new session still requires explicit activation.
+Carry the active mode, established paths, session/example/criterion IDs, pending questions, and unsaved entries in the current session's handoff or compaction summary. Projects that want deterministic compaction or turn-end reminders may opt into session-gated local hooks under [hook guidance](hooks.md); installing skills never activates hooks automatically. Read only history already provided or explicitly authorized for this workflow. A new session still requires explicit activation.
 
 Store review data in the working project's established private location. The skill records local evidence; it does not automatically commit, upload, publish, or copy identifying source data into a public skill repository.
 

@@ -15,6 +15,12 @@ Run each available cell through the actual project execution boundary. Preserve 
 
 The three-cell A/C/D comparison is useful when B is unavailable. If A is also unavailable and cannot be recovered comparably, report that limit. D versus C can establish a new-model ablation result; it cannot establish that the upgrade enabled that reduction or that D meets the old production quality bar. Missing cells remain unrun. Independently tuned simplified prompts for each model are different treatments, not the same B/D column.
 
+## Roles and isolation
+
+Run authorized cells in parallel, each in its own worktree or run directory with a pinned model version, assembled prompt, tools and settings. Return uncommitted candidates. Keep the approved evaluator fixed. For semantic checks, use a fresh read-only judge blind to the model and design. Prefer a distinct model family when authorized. See the [harness mapping](../../run-eval/references/harnesses.md).
+
+Without worktrees or subagents, run available cells sequentially in separate directories. Mark missing old-model cells unrun and disclose any shared judging context.
+
 ## What to reconsider
 
 Sutton's essay motivates revisiting human-built complexity as general capabilities improve; it is not a theorem about prompt length. The author's original URL is reproduced in this [university-hosted facsimile of The Bitter Lesson](https://www.cs.utexas.edu/~eunsol/courses/data/bitter_lesson.pdf).
@@ -27,7 +33,7 @@ Start with the project's identified workarounds and failure history. Use [Ablati
 
 ## Production evidence
 
-Offline evals should cover representative traffic and consequential behavior, including malformed outputs, failure/review paths and relevant tool state. When a model-based judge is used, keep its approved version fixed; do not tune it to reward the new prompt. Preserve actual error and unknown counts and check critical slices separately from averages.
+Offline evals should cover representative traffic and consequential behavior, including malformed outputs, failure/review paths and relevant tool state. Preserve actual error and unknown counts and check critical slices separately from averages. Replacing fragile prose guardrails with deterministic hooks, tool bounds, or verifier scripts can also be evaluated as an explicit, separately scoped simplification candidate.
 
 Measure full execution costs and latency, including output/reasoning work, retries and tools. Cache policy, concurrency, rate limits and model effort can materially affect those measurements. Mark unknowns. Pin model versions when available and retain bundle content hashes and the original baseline. [Official prompt-version guidance](https://developers.openai.com/api/docs/guides/prompt-engineering).
 

@@ -58,9 +58,17 @@ Optional `context` and `reference` carry permitted task evidence. `gold` is PASS
 
 Incomplete inputs, unresolved check applicability, uncertain labels, and missing artifacts stay in a separate incomplete queue. Report the count and reasons. A product run generates a new output; it does not reuse the old output's FAIL label as the new result.
 
+## Roles and isolation
+
+For native runners and local packages, use code for schema validation, input projection, deterministic checks, content and verdict hashing, and post-freeze label comparison.
+
+Give a fresh, non-forked, read-only judge only the allowlisted payload for each binary criterion. Exclude generator reasoning, edit history and gold labels. Batch independent cases or criteria in parallel and run long suites in the background where supported. Use a distinct judge model family when configured and authorized. See the [harness mapping](harnesses.md).
+
+Without subagents, the active agent may judge only with explicit disclosure of any prior exposure to generator context or gold labels.
+
 ## Blind projection and results
 
-Emit only `{id, input, output, context, reference, checks}` with a fresh opaque run ID, and the selected check definitions. Omit absent optional fields. Keep original IDs, gold, source, family, suite, slice, lane, notes, and all unselected rows private. A contextual clue can still leak a label even after structural projection; inspect the permitted view.
+Have a narrow script emit only `{id, input, output, context, reference, checks}` with a fresh opaque run ID, and the selected check definitions. Omit absent optional fields. Keep original IDs, gold, source, family, suite, slice, lane, notes, and all unselected rows private. A contextual clue can still leak a label even after structural projection; inspect the permitted view.
 
 Per-criterion result: run ID, check ID, route, short evidence observation, concise rationale, and PASS/FAIL/UNKNOWN/ERROR. Code results come from code, with any exception recorded as ERROR. Missing required evidence or unresolved applicability is UNKNOWN, not a fabricated answer.
 
